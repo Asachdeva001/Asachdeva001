@@ -139,10 +139,10 @@
       <rect x="75" y="120" width="1050" height="16" rx="8"/>
     </clipPath>
     <g clip-path="url(#bar-clip)">
-      <rect x="75.00" y="120" width="664.28" height="16" fill="#DA5B0B"/>
-<rect x="739.28" y="120" width="145.93" height="16" fill="#f1e05a"/>
-<rect x="885.21" y="120" width="131.79" height="16" fill="#3178c6"/>
-<rect x="1017.00" y="120" width="57.27" height="16" fill="#3572A5"/>
+      <rect x="75.00" y="120" width="664.19" height="16" fill="#DA5B0B"/>
+<rect x="739.19" y="120" width="145.91" height="16" fill="#f1e05a"/>
+<rect x="885.10" y="120" width="131.78" height="16" fill="#3178c6"/>
+<rect x="1016.88" y="120" width="57.40" height="16" fill="#3572A5"/>
 <rect x="1074.28" y="120" width="17.28" height="16" fill="#e34c26"/>
 <rect x="1091.56" y="120" width="13.37" height="16" fill="#663399"/>
 
